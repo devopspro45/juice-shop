@@ -15,11 +15,10 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@<sha> # vX: use the latest major; Phase 1 pins it
+      - uses: actions/setup-node@v4 # vX: use the latest major; Phase 1 pins it
         with:
           node-version: 22      # any version your fork's package.json "engines" allows
           cache: npm
       - run: npm ci
       - run: npm run lint       # run whichever of lint / test:server exist in package.json
       - run: npm run test:server
-      
