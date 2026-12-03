@@ -5,7 +5,7 @@ on:
     branches: [main, master]
 
 permissions:
-  contents: read          # default to read-only; widen per job only when needed
+  contents: read
 
 jobs:
   build-test:
