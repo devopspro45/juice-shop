@@ -1,8 +1,9 @@
 name: zizmor
 on:
-push:
-branches: [test]
-pull_request:
+  pull_request:
+  push:
+    branches: [main, master]
+
 permissions: {}
 jobs:
 zizmor:
